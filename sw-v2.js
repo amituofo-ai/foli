@@ -1,4 +1,4 @@
-const CACHE_NAME = 'foli-cache-v23.33';
+const CACHE_NAME = 'foli-cache-v23.34';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
